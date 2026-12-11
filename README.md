@@ -1,6 +1,9 @@
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:39FF14&height=180&section=header&text=GANESH%20KAREGAONKAR&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+</p>
+
 <!-- ANIMATED HEADER -->
-<h1 align="center">Hi 👋, I'm Ganesh Karegaonkar</h1>
 
 <h3 align="center">💻 A Passionate Diploma IT Student | 🎮 Gamer | 🧩 Problem Solver</h3>
 
