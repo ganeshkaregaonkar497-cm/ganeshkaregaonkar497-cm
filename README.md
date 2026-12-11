@@ -44,6 +44,7 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -51,15 +52,14 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshkaregaonkar497-cm&layout=compact&theme=chartreuse-dark&hide_border=true" height="165" />
 </p>
 
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ganeshkaregaonkar497-cm&theme=chartreuse-dark&hide_border=true" />
 </p>
 
----
+
+
 
 ## 🎯 My Interests
 
