@@ -1,16 +1,72 @@
-## Hi there 👋
 
-<!--
-**ganeshkaregaonkar497-cm/ganeshkaregaonkar497-cm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ANIMATED HEADER -->
+<h1 align="center">Hi 👋, I'm Ganesh Karegaonkar</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">💻 A Passionate Diploma IT Student | 🎮 Gamer | 🧩 Problem Solver</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning+New+Technologies;Gaming+%2B+Coding;Dream+Big%2C+Code+Bigger!" alt="Typing SVG" />
+</p>
+
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 I'm a Diploma Information Technology Student.
+- 💻 I enjoy learning programming and new technologies.
+- 🎮 Gaming enthusiast.
+- 🧩 Interested in problem solving.
+- 🌱 Always learning and improving my coding skills.
+- 🚀 Exploring different areas of technology.
+
+---
+
+## ⚡ My Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,python" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ganeshkaregaonkar497-cm&show_icons=true&theme=chartreuse-dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshkaregaonkar497-cm&layout=compact&theme=chartreuse-dark&hide_border=true" height="165" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ganeshkaregaonkar497-cm&theme=chartreuse-dark&hide_border=true" />
+</p>
+
+---
+
+## 🎯 My Interests
+
+- 🎮 Gaming
+- 🧩 Problem Solving
+- 💻 Programming
+- 🚀 Learning New Technologies
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.instagram.com/lx_ganesh_295">
+    <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:ganeshkaregaonkar497@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">💚 Dream Big, Code Bigger!</h3>
+<h4 align="center">Thanks for visiting my profile! ⭐</h4>
