@@ -26,9 +26,21 @@
 
 ## ⚡ My Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,python" />
+
+<h3 align="center">💻 Languages & Technologies</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,python&theme=dark" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-Learning-39FF14?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-Learning-39FF14?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-Learning-39FF14?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML-Learning-39FF14?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Learning-39FF14?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
 
 ---
 
